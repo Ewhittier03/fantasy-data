@@ -1,19 +1,635 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T14:01:35.021Z",
+  "generated_at": "2026-12-01T14:16:37.226Z",
   "data_type": "fantasy_changes",
-  "previous_generated_at": "2026-12-01T13:46:41.206Z",
-  "current_generated_at": "2026-12-01T14:01:35.021Z",
-  "has_changes": false,
-  "has_actionable_changes": false,
+  "previous_generated_at": "2026-12-01T14:01:35.021Z",
+  "current_generated_at": "2026-12-01T14:16:37.226Z",
+  "has_changes": true,
+  "has_actionable_changes": true,
   "leagues": {
-    "gcs": [],
+    "gcs": [
+      {
+        "roster_id": 5,
+        "players_added": [],
+        "players_removed": [],
+        "starters_added": [],
+        "starters_removed": [],
+        "reserve_added": [
+          "8167"
+        ],
+        "reserve_removed": [],
+        "waiver_position_before": 4,
+        "waiver_position_after": 4
+      }
+    ],
     "gcs_2_0": []
   },
   "players": [],
   "trending": {
-    "adds": [],
-    "drops": []
+    "adds": [
+      {
+        "player_id": "13322",
+        "before": 711725,
+        "after": 803159,
+        "delta": 91434
+      },
+      {
+        "player_id": "12524",
+        "before": 406912,
+        "after": 427600,
+        "delta": 20688
+      },
+      {
+        "player_id": "13285",
+        "before": 386025,
+        "after": 412025,
+        "delta": 26000
+      },
+      {
+        "player_id": "11557",
+        "before": 284840,
+        "after": 304024,
+        "delta": 19184
+      },
+      {
+        "player_id": "6783",
+        "before": 165816,
+        "after": 176445,
+        "delta": 10629
+      },
+      {
+        "player_id": "12718",
+        "before": 138141,
+        "after": 153432,
+        "delta": 15291
+      },
+      {
+        "player_id": "4943",
+        "before": 112248,
+        "after": 126732,
+        "delta": 14484
+      },
+      {
+        "player_id": "1433",
+        "before": 108376,
+        "after": 125752,
+        "delta": 17376
+      },
+      {
+        "player_id": "12533",
+        "before": 97416,
+        "after": 109287,
+        "delta": 11871
+      },
+      {
+        "player_id": "9482",
+        "before": 99819,
+        "after": 102744,
+        "delta": 2925
+      },
+      {
+        "player_id": "10219",
+        "before": 97227,
+        "after": 98820,
+        "delta": 1593
+      },
+      {
+        "player_id": "TB",
+        "before": 83795,
+        "after": 97605,
+        "delta": 13810
+      },
+      {
+        "player_id": "SF",
+        "before": 85848,
+        "after": 95544,
+        "delta": 9696
+      },
+      {
+        "player_id": "13294",
+        "before": 85796,
+        "after": 93288,
+        "delta": 7492
+      },
+      {
+        "player_id": "11603",
+        "before": 75858,
+        "after": 89580,
+        "delta": 13722
+      },
+      {
+        "player_id": "8132",
+        "before": 75205,
+        "after": 83355,
+        "delta": 8150
+      },
+      {
+        "player_id": "7553",
+        "before": 71085,
+        "after": 81564,
+        "delta": 10479
+      },
+      {
+        "player_id": "8135",
+        "before": 65996,
+        "after": 78974,
+        "delta": 12978
+      },
+      {
+        "player_id": "5995",
+        "before": 74925,
+        "after": 77895,
+        "delta": 2970
+      },
+      {
+        "player_id": "13968",
+        "before": 67778,
+        "after": 77368,
+        "delta": 9590
+      },
+      {
+        "player_id": "11628",
+        "before": 67860,
+        "after": 71000,
+        "delta": 3140
+      },
+      {
+        "player_id": "9756",
+        "before": 57240,
+        "after": 67626,
+        "delta": 10386
+      },
+      {
+        "player_id": "4039",
+        "before": 56952,
+        "after": 65784,
+        "delta": 8832
+      },
+      {
+        "player_id": "11577",
+        "before": 54040,
+        "after": 62212,
+        "delta": 8172
+      },
+      {
+        "player_id": "11834",
+        "before": 52304,
+        "after": 55888,
+        "delta": 3584
+      },
+      {
+        "player_id": "12540",
+        "before": 49500,
+        "after": 54720,
+        "delta": 5220
+      },
+      {
+        "player_id": "6130",
+        "before": 51498,
+        "after": 53793,
+        "delta": 2295
+      },
+      {
+        "player_id": "4147",
+        "before": 46892,
+        "after": 51340,
+        "delta": 4448
+      },
+      {
+        "player_id": "DET",
+        "before": 42777,
+        "after": 49590,
+        "delta": 6813
+      },
+      {
+        "player_id": "2505",
+        "before": 47097,
+        "after": 46368,
+        "delta": -729
+      },
+      {
+        "player_id": "13394",
+        "before": 38554,
+        "after": 40474,
+        "delta": 1920
+      },
+      {
+        "player_id": "10226",
+        "before": 37665,
+        "after": 39924,
+        "delta": 2259
+      },
+      {
+        "player_id": "1264",
+        "before": 37230,
+        "after": 39126,
+        "delta": 1896
+      },
+      {
+        "player_id": "8408",
+        "before": 31465,
+        "after": 35105,
+        "delta": 3640
+      },
+      {
+        "player_id": "13545",
+        "before": 28800,
+        "after": 34476,
+        "delta": 5676
+      },
+      {
+        "player_id": "7042",
+        "before": 30195,
+        "after": 33375,
+        "delta": 3180
+      },
+      {
+        "player_id": "12492",
+        "before": 26584,
+        "after": 31424,
+        "delta": 4840
+      },
+      {
+        "player_id": "2747",
+        "before": 27515,
+        "after": 31400,
+        "delta": 3885
+      },
+      {
+        "player_id": "13282",
+        "before": 29030,
+        "after": 31295,
+        "delta": 2265
+      },
+      {
+        "player_id": "GB",
+        "before": 26184,
+        "after": 30366,
+        "delta": 4182
+      },
+      {
+        "player_id": "13296",
+        "before": 28984,
+        "after": 29584,
+        "delta": 600
+      },
+      {
+        "player_id": "WAS",
+        "before": 26873,
+        "after": 29043,
+        "delta": 2170
+      },
+      {
+        "player_id": "BUF",
+        "before": 24344,
+        "after": 28283,
+        "delta": 3939
+      },
+      {
+        "player_id": "5947",
+        "before": 27510,
+        "after": 27918,
+        "delta": 408
+      },
+      {
+        "player_id": "5870",
+        "before": 26575,
+        "after": 27335,
+        "delta": 760
+      },
+      {
+        "player_id": "12514",
+        "before": 24633,
+        "after": 27076,
+        "delta": 2443
+      },
+      {
+        "player_id": "7611",
+        "before": 25650,
+        "after": 26802,
+        "delta": 1152
+      },
+      {
+        "player_id": "6650",
+        "before": 23512,
+        "after": 25704,
+        "delta": 2192
+      },
+      {
+        "player_id": "11586",
+        "before": 23944,
+        "after": 25336,
+        "delta": 1392
+      },
+      {
+        "player_id": "1945",
+        "before": 0,
+        "after": 24976,
+        "delta": 24976
+      }
+    ],
+    "drops": [
+      {
+        "player_id": "4017",
+        "before": 590896,
+        "after": 628272,
+        "delta": 37376
+      },
+      {
+        "player_id": "11610",
+        "before": 331504,
+        "after": 360192,
+        "delta": 28688
+      },
+      {
+        "player_id": "NYG",
+        "before": 140844,
+        "after": 159712,
+        "delta": 18868
+      },
+      {
+        "player_id": "WAS",
+        "before": 139657,
+        "after": 159187,
+        "delta": 19530
+      },
+      {
+        "player_id": "11783",
+        "before": 144536,
+        "after": 156624,
+        "delta": 12088
+      },
+      {
+        "player_id": "JAX",
+        "before": 131802,
+        "after": 149262,
+        "delta": 17460
+      },
+      {
+        "player_id": "10218",
+        "before": 122318,
+        "after": 131768,
+        "delta": 9450
+      },
+      {
+        "player_id": "2505",
+        "before": 111663,
+        "after": 125082,
+        "delta": 13419
+      },
+      {
+        "player_id": "5012",
+        "before": 100656,
+        "after": 111249,
+        "delta": 10593
+      },
+      {
+        "player_id": "3271",
+        "before": 101493,
+        "after": 110799,
+        "delta": 9306
+      },
+      {
+        "player_id": "6650",
+        "before": 99952,
+        "after": 108872,
+        "delta": 8920
+      },
+      {
+        "player_id": "9482",
+        "before": 88902,
+        "after": 103104,
+        "delta": 14202
+      },
+      {
+        "player_id": "5119",
+        "before": 90765,
+        "after": 101910,
+        "delta": 11145
+      },
+      {
+        "player_id": "CLE",
+        "before": 88410,
+        "after": 101395,
+        "delta": 12985
+      },
+      {
+        "player_id": "12545",
+        "before": 91168,
+        "after": 100064,
+        "delta": 8896
+      },
+      {
+        "player_id": "11631",
+        "before": 92690,
+        "after": 100025,
+        "delta": 7335
+      },
+      {
+        "player_id": "13269",
+        "before": 82304,
+        "after": 88088,
+        "delta": 5784
+      },
+      {
+        "player_id": "NE",
+        "before": 70700,
+        "after": 79786,
+        "delta": 9086
+      },
+      {
+        "player_id": "1373",
+        "before": 71204,
+        "after": 79316,
+        "delta": 8112
+      },
+      {
+        "player_id": "9480",
+        "before": 67347,
+        "after": 74304,
+        "delta": 6957
+      },
+      {
+        "player_id": "13276",
+        "before": 59944,
+        "after": 65736,
+        "delta": 5792
+      },
+      {
+        "player_id": "10213",
+        "before": 60102,
+        "after": 64836,
+        "delta": 4734
+      },
+      {
+        "player_id": "4035",
+        "before": 58976,
+        "after": 64168,
+        "delta": 5192
+      },
+      {
+        "player_id": "11563",
+        "before": 59082,
+        "after": 63030,
+        "delta": 3948
+      },
+      {
+        "player_id": "96",
+        "before": 58884,
+        "after": 62784,
+        "delta": 3900
+      },
+      {
+        "player_id": "12491",
+        "before": 57186,
+        "after": 62076,
+        "delta": 4890
+      },
+      {
+        "player_id": "HOU",
+        "before": 54940,
+        "after": 60725,
+        "delta": 5785
+      },
+      {
+        "player_id": "6083",
+        "before": 48810,
+        "after": 57205,
+        "delta": 8395
+      },
+      {
+        "player_id": "13424",
+        "before": 51344,
+        "after": 56168,
+        "delta": 4824
+      },
+      {
+        "player_id": "1166",
+        "before": 51144,
+        "after": 54688,
+        "delta": 3544
+      },
+      {
+        "player_id": "12483",
+        "before": 51246,
+        "after": 54346,
+        "delta": 3100
+      },
+      {
+        "player_id": "12773",
+        "before": 49410,
+        "after": 53244,
+        "delta": 3834
+      },
+      {
+        "player_id": "7567",
+        "before": 47456,
+        "after": 52440,
+        "delta": 4984
+      },
+      {
+        "player_id": "TB",
+        "before": 47490,
+        "after": 51150,
+        "delta": 3660
+      },
+      {
+        "player_id": "421",
+        "before": 46665,
+        "after": 51003,
+        "delta": 4338
+      },
+      {
+        "player_id": "5045",
+        "before": 45873,
+        "after": 49500,
+        "delta": 3627
+      },
+      {
+        "player_id": "11630",
+        "before": 44316,
+        "after": 48555,
+        "delta": 4239
+      },
+      {
+        "player_id": "12496",
+        "before": 44340,
+        "after": 48486,
+        "delta": 4146
+      },
+      {
+        "player_id": "11637",
+        "before": 45108,
+        "after": 47853,
+        "delta": 2745
+      },
+      {
+        "player_id": "4066",
+        "before": 42848,
+        "after": 46072,
+        "delta": 3224
+      },
+      {
+        "player_id": "13301",
+        "before": 42125,
+        "after": 45712,
+        "delta": 3587
+      },
+      {
+        "player_id": "11624",
+        "before": 41877,
+        "after": 45504,
+        "delta": 3627
+      },
+      {
+        "player_id": "12492",
+        "before": 41704,
+        "after": 45056,
+        "delta": 3352
+      },
+      {
+        "player_id": "13296",
+        "before": 38864,
+        "after": 42456,
+        "delta": 3592
+      },
+      {
+        "player_id": "4993",
+        "before": 38840,
+        "after": 42008,
+        "delta": 3168
+      },
+      {
+        "player_id": "1479",
+        "before": 37948,
+        "after": 40808,
+        "delta": 2860
+      },
+      {
+        "player_id": "6130",
+        "before": 34866,
+        "after": 39159,
+        "delta": 4293
+      },
+      {
+        "player_id": "12540",
+        "before": 34866,
+        "after": 37278,
+        "delta": 2412
+      },
+      {
+        "player_id": "7562",
+        "before": 33796,
+        "after": 36974,
+        "delta": 3178
+      },
+      {
+        "player_id": "13414",
+        "before": 33684,
+        "after": 35644,
+        "delta": 1960
+      }
+    ]
   },
   "source_health_changes": []
 }
