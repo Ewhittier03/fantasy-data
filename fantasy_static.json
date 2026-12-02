@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T08:31:34.755Z",
+  "generated_at": "2026-12-02T08:46:34.751Z",
   "data_type": "fantasy_static",
   "identity": {
     "sleeper_user_id": "807399587525566464",
     "sleeper_display_name": "EthanWhittier"
   },
   "source_generations": {
-    "sleeper": "2026-12-02T08:16:40.118Z",
+    "sleeper": "2026-12-02T08:31:36.945Z",
     "nfl": "2026-11-09T06:00:48.080Z",
     "market": "2026-12-02T05:00:39.769Z"
   },
@@ -130,7 +130,7 @@
         "trade_review_days": 0,
         "bench_lock": 0,
         "offseason_adds": 0,
-        "leg": 12,
+        "leg": 13,
         "reserve_slots": 1,
         "reserve_allow_cov": 1,
         "daily_waivers_last_ran": 11
@@ -11958,23 +11958,6 @@
         "fantasypros_id": null
       }
     },
-    "12504": {
-      "sleeper_id": "12504",
-      "name": "Kaleb Johnson",
-      "team": "GB",
-      "position": "RB",
-      "fantasy_positions": [
-        "RB"
-      ],
-      "ids": {
-        "sleeper_id": "12504",
-        "espn_id": null,
-        "gsis_id": null,
-        "pfr_id": null,
-        "pff_id": null,
-        "fantasypros_id": null
-      }
-    },
     "12506": {
       "sleeper_id": "12506",
       "name": "Harold Fannin Jr.",
@@ -12741,16 +12724,16 @@
         "fantasypros_id": null
       }
     },
-    "JAX": {
-      "sleeper_id": "JAX",
-      "name": "Jacksonville Jaguars",
-      "team": "JAX",
+    "GB": {
+      "sleeper_id": "GB",
+      "name": "Green Bay Packers",
+      "team": "GB",
       "position": "DEF",
       "fantasy_positions": [
         "DEF"
       ],
       "ids": {
-        "sleeper_id": "JAX",
+        "sleeper_id": "GB",
         "espn_id": null,
         "gsis_id": null,
         "pfr_id": null,
@@ -12819,23 +12802,6 @@
       ],
       "ids": {
         "sleeper_id": "KC",
-        "espn_id": null,
-        "gsis_id": null,
-        "pfr_id": null,
-        "pff_id": null,
-        "fantasypros_id": null
-      }
-    },
-    "DET": {
-      "sleeper_id": "DET",
-      "name": "Detroit Lions",
-      "team": "DET",
-      "position": "DEF",
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "ids": {
-        "sleeper_id": "DET",
         "espn_id": null,
         "gsis_id": null,
         "pfr_id": null,
@@ -13047,6 +13013,23 @@
         "fantasypros_id": null
       }
     },
+    "DET": {
+      "sleeper_id": "DET",
+      "name": "Detroit Lions",
+      "team": "DET",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "ids": {
+        "sleeper_id": "DET",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
+    },
     "LAC": {
       "sleeper_id": "LAC",
       "name": "Los Angeles Chargers",
@@ -13098,23 +13081,6 @@
         "fantasypros_id": null
       }
     },
-    "GB": {
-      "sleeper_id": "GB",
-      "name": "Green Bay Packers",
-      "team": "GB",
-      "position": "DEF",
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "ids": {
-        "sleeper_id": "GB",
-        "espn_id": null,
-        "gsis_id": null,
-        "pfr_id": null,
-        "pff_id": null,
-        "fantasypros_id": null
-      }
-    },
     "WAS": {
       "sleeper_id": "WAS",
       "name": "Washington Commanders",
@@ -13125,6 +13091,23 @@
       ],
       "ids": {
         "sleeper_id": "WAS",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
+    },
+    "JAX": {
+      "sleeper_id": "JAX",
+      "name": "Jacksonville Jaguars",
+      "team": "JAX",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "ids": {
+        "sleeper_id": "JAX",
         "espn_id": null,
         "gsis_id": null,
         "pfr_id": null,
@@ -13168,10 +13151,10 @@
     }
   },
   "compiler_health": {
-    "player_count": 260,
+    "player_count": 259,
     "nfl_matches": 0,
-    "market_matches": 182,
+    "market_matches": 181,
     "nfl_match_rate": 0,
-    "market_match_rate": 0.7
+    "market_match_rate": 0.6988416988416989
   }
 }
