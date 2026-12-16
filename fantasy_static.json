@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:16:34.909Z",
+  "generated_at": "2026-12-16T08:31:38.220Z",
   "data_type": "fantasy_static",
   "identity": {
     "sleeper_user_id": "807399587525566464",
     "sleeper_display_name": "EthanWhittier"
   },
   "source_generations": {
-    "sleeper": "2026-12-16T07:31:38.947Z",
+    "sleeper": "2026-12-16T08:16:38.071Z",
     "nfl": "2026-11-09T06:00:48.080Z",
     "market": "2026-12-16T05:00:40.167Z"
   },
@@ -130,7 +130,7 @@
         "trade_review_days": 0,
         "bench_lock": 0,
         "offseason_adds": 0,
-        "leg": 14,
+        "leg": 15,
         "reserve_slots": 1,
         "reserve_allow_cov": 1,
         "daily_waivers_last_ran": 11
@@ -4863,7 +4863,7 @@
         "trade_review_days": 1,
         "bench_lock": 0,
         "offseason_adds": 0,
-        "leg": 14,
+        "leg": 15,
         "reserve_slots": 2,
         "reserve_allow_cov": 1,
         "daily_waivers_last_ran": 18
@@ -8747,6 +8747,21 @@
     }
   },
   "player_identity": {
+    "0": {
+      "sleeper_id": "0",
+      "name": null,
+      "team": null,
+      "position": null,
+      "fantasy_positions": [],
+      "ids": {
+        "sleeper_id": "0",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
+    },
     "421": {
       "sleeper_id": "421",
       "name": "Matthew Stafford",
@@ -11297,6 +11312,23 @@
         "fantasypros_id": null
       }
     },
+    "11576": {
+      "sleeper_id": "11576",
+      "name": "Braelon Allen",
+      "team": "NYJ",
+      "position": "RB",
+      "fantasy_positions": [
+        "RB"
+      ],
+      "ids": {
+        "sleeper_id": "11576",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
+    },
     "11579": {
       "sleeper_id": "11579",
       "name": "Audric Estime",
@@ -13051,10 +13083,10 @@
     }
   },
   "compiler_health": {
-    "player_count": 253,
+    "player_count": 255,
     "nfl_matches": 0,
-    "market_matches": 177,
+    "market_matches": 178,
     "nfl_match_rate": 0,
-    "market_match_rate": 0.6996047430830039
+    "market_match_rate": 0.6980392156862745
   }
 }
