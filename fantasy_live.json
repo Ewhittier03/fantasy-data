@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T10:46:36.178Z",
+  "generated_at": "2026-12-16T11:01:40.094Z",
   "data_type": "fantasy_live",
   "source_health": {
-    "compiled_at": "2026-12-16T10:46:36.171Z",
+    "compiled_at": "2026-12-16T11:01:40.085Z",
     "overall_status": "degraded",
     "sources": {
       "sleeper": {
         "generated_at": "2026-12-16T10:01:37.846Z",
-        "age_minutes": 45,
+        "age_minutes": 60,
         "upstream_health": "ok",
         "valid": true
       },
       "nfl": {
         "generated_at": "2026-11-09T06:00:48.080Z",
-        "age_minutes": 53566,
+        "age_minutes": 53581,
         "upstream_health": "degraded",
         "valid": true
       },
       "market": {
-        "generated_at": "2026-12-16T05:00:40.167Z",
-        "age_minutes": 346,
+        "generated_at": "2026-12-16T11:00:46.299Z",
+        "age_minutes": 1,
         "upstream_health": "ok",
         "valid": true,
-        "market_players": 193,
+        "market_players": 196,
         "draft_rankings": 0,
         "adp_rows": 0,
         "parser_issues": []
@@ -7191,7 +7191,18 @@
         "gcs": null,
         "gcs_2_0": null
       },
-      "market": null,
+      "market": {
+        "draft_ppr_rank": null,
+        "adp_rank": null,
+        "average_adp": null,
+        "ros_ppr_rank": null,
+        "weekly_flex_rank": null,
+        "weekly_qb_rank": null,
+        "weekly_rb_rank": null,
+        "weekly_wr_rank": null,
+        "weekly_te_rank": null,
+        "season_projected_fantasy_points": null
+      },
       "usage": null,
       "injury": null
     },
@@ -10510,7 +10521,18 @@
         "gcs": null,
         "gcs_2_0": null
       },
-      "market": null,
+      "market": {
+        "draft_ppr_rank": null,
+        "adp_rank": null,
+        "average_adp": null,
+        "ros_ppr_rank": null,
+        "weekly_flex_rank": null,
+        "weekly_qb_rank": null,
+        "weekly_rb_rank": null,
+        "weekly_wr_rank": null,
+        "weekly_te_rank": null,
+        "season_projected_fantasy_points": null
+      },
       "usage": null,
       "injury": null
     },
@@ -13618,6 +13640,6 @@
   "source_summary": {
     "relevant_players": 255,
     "nfl_matches": 0,
-    "market_matches": 178
+    "market_matches": 180
   }
 }
