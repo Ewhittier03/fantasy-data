@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T07:01:41.654Z",
+  "generated_at": "2026-12-16T08:01:35.231Z",
   "data_type": "fantasy_live",
   "source_health": {
-    "compiled_at": "2026-12-16T07:01:41.648Z",
+    "compiled_at": "2026-12-16T08:01:35.213Z",
     "overall_status": "degraded",
     "sources": {
       "sleeper": {
-        "generated_at": "2026-12-16T06:46:36.168Z",
-        "age_minutes": 15,
+        "generated_at": "2026-12-16T07:31:38.947Z",
+        "age_minutes": 30,
         "upstream_health": "ok",
         "valid": true
       },
       "nfl": {
         "generated_at": "2026-11-09T06:00:48.080Z",
-        "age_minutes": 53341,
+        "age_minutes": 53401,
         "upstream_health": "degraded",
         "valid": true
       },
       "market": {
         "generated_at": "2026-12-16T05:00:40.167Z",
-        "age_minutes": 121,
+        "age_minutes": 181,
         "upstream_health": "ok",
         "valid": true,
         "market_players": 193,
@@ -45,7 +45,7 @@
   "leagues": {
     "gcs": {
       "league_id": "1389737761912664064",
-      "status": "in_season",
+      "status": "post_season",
       "season": "2026",
       "draft_id": "1389737761912664065",
       "my_roster_id": 7,
@@ -722,7 +722,7 @@
           ],
           "roster_id": 1,
           "custom_points": null,
-          "matchup_id": 2,
+          "matchup_id": null,
           "starters": [
             "4984",
             "9221",
@@ -784,7 +784,7 @@
           ],
           "roster_id": 2,
           "custom_points": null,
-          "matchup_id": 3,
+          "matchup_id": 5,
           "starters": [
             "11566",
             "12534",
@@ -846,7 +846,7 @@
           ],
           "roster_id": 3,
           "custom_points": null,
-          "matchup_id": 6,
+          "matchup_id": 1,
           "starters": [
             "6804",
             "11586",
@@ -907,7 +907,7 @@
           ],
           "roster_id": 4,
           "custom_points": null,
-          "matchup_id": 5,
+          "matchup_id": 2,
           "starters": [
             "7523",
             "8138",
@@ -967,7 +967,7 @@
           ],
           "roster_id": 5,
           "custom_points": null,
-          "matchup_id": 6,
+          "matchup_id": 4,
           "starters": [
             "9758",
             "4199",
@@ -1027,7 +1027,7 @@
           ],
           "roster_id": 6,
           "custom_points": null,
-          "matchup_id": 4,
+          "matchup_id": 1,
           "starters": [
             "11560",
             "12469",
@@ -1088,7 +1088,7 @@
           ],
           "roster_id": 7,
           "custom_points": null,
-          "matchup_id": 1,
+          "matchup_id": 5,
           "starters": [
             "4046",
             "4034",
@@ -1150,7 +1150,7 @@
           ],
           "roster_id": 8,
           "custom_points": null,
-          "matchup_id": 1,
+          "matchup_id": null,
           "starters": [
             "6797",
             "11435",
@@ -1211,7 +1211,7 @@
           ],
           "roster_id": 9,
           "custom_points": null,
-          "matchup_id": 2,
+          "matchup_id": null,
           "starters": [
             "6770",
             "8151",
@@ -1271,7 +1271,7 @@
           ],
           "roster_id": 10,
           "custom_points": null,
-          "matchup_id": 4,
+          "matchup_id": 2,
           "starters": [
             "9228",
             "11579",
@@ -1331,7 +1331,7 @@
           ],
           "roster_id": 11,
           "custom_points": null,
-          "matchup_id": 5,
+          "matchup_id": null,
           "starters": [
             "421",
             "7611",
@@ -1392,7 +1392,7 @@
           ],
           "roster_id": 12,
           "custom_points": null,
-          "matchup_id": 3,
+          "matchup_id": 4,
           "starters": [
             "3294",
             "7543",
@@ -1438,7 +1438,7 @@
     },
     "gcs_2_0": {
       "league_id": "1389347432927608832",
-      "status": "in_season",
+      "status": "post_season",
       "season": "2026",
       "draft_id": "1389347432927608833",
       "my_roster_id": 1,
@@ -2041,7 +2041,7 @@
           ],
           "roster_id": 1,
           "custom_points": null,
-          "matchup_id": 1,
+          "matchup_id": null,
           "starters": [
             "7523",
             "6813",
@@ -2105,7 +2105,7 @@
           ],
           "roster_id": 2,
           "custom_points": null,
-          "matchup_id": 3,
+          "matchup_id": null,
           "starters": [
             "12522",
             "4034",
@@ -2169,7 +2169,7 @@
           ],
           "roster_id": 3,
           "custom_points": null,
-          "matchup_id": 4,
+          "matchup_id": 5,
           "starters": [
             "4046",
             "9224",
@@ -2295,7 +2295,7 @@
           ],
           "roster_id": 5,
           "custom_points": null,
-          "matchup_id": 5,
+          "matchup_id": 4,
           "starters": [
             "8183",
             "8132",
@@ -2419,7 +2419,7 @@
           ],
           "roster_id": 7,
           "custom_points": null,
-          "matchup_id": 3,
+          "matchup_id": 1,
           "starters": [
             "4984",
             "12533",
@@ -2482,7 +2482,7 @@
           ],
           "roster_id": 8,
           "custom_points": null,
-          "matchup_id": 2,
+          "matchup_id": 1,
           "starters": [
             "6770",
             "4866",
@@ -2606,7 +2606,7 @@
           ],
           "roster_id": 10,
           "custom_points": null,
-          "matchup_id": 1,
+          "matchup_id": 2,
           "starters": [
             "3163",
             "9509",
@@ -2655,406 +2655,406 @@
     "lookback_hours": 24,
     "adds": [
       {
-        "count": 4284072,
+        "count": 4518045,
         "player_id": "9506"
       },
       {
-        "count": 1289664,
-        "player_id": "12472"
-      },
-      {
-        "count": 1274310,
+        "count": 1345293,
         "player_id": "12787"
       },
       {
-        "count": 711672,
+        "count": 1329000,
+        "player_id": "12472"
+      },
+      {
+        "count": 738492,
         "player_id": "13317"
       },
       {
-        "count": 668322,
+        "count": 686280,
         "player_id": "8111"
       },
       {
-        "count": 422060,
+        "count": 435324,
         "player_id": "7694"
       },
       {
-        "count": 393183,
+        "count": 407890,
         "player_id": "9754"
       },
       {
-        "count": 385275,
+        "count": 395625,
         "player_id": "5119"
       },
       {
-        "count": 358771,
+        "count": 368102,
         "player_id": "WAS"
       },
       {
-        "count": 205830,
+        "count": 210339,
         "player_id": "3271"
       },
       {
-        "count": 196720,
+        "count": 201232,
         "player_id": "12492"
       },
       {
-        "count": 192065,
+        "count": 196525,
         "player_id": "TB"
       },
       {
-        "count": 184856,
+        "count": 190256,
         "player_id": "8205"
       },
       {
-        "count": 179851,
+        "count": 185759,
         "player_id": "10218"
       },
       {
-        "count": 164038,
+        "count": 170254,
         "player_id": "4144"
       },
       {
-        "count": 131409,
+        "count": 134991,
         "player_id": "5995"
       },
       {
-        "count": 129659,
+        "count": 132282,
         "player_id": "GB"
       },
       {
-        "count": 120432,
+        "count": 123336,
         "player_id": "12524"
       },
       {
-        "count": 93520,
+        "count": 95832,
         "player_id": "11562"
       },
       {
-        "count": 92078,
+        "count": 95004,
         "player_id": "13414"
       },
       {
-        "count": 89190,
+        "count": 91719,
         "player_id": "8134"
       },
       {
-        "count": 87128,
+        "count": 88640,
         "player_id": "13276"
       },
       {
-        "count": 86164,
+        "count": 88616,
         "player_id": "NYJ"
       },
       {
-        "count": 85995,
+        "count": 87492,
         "player_id": "SF"
       },
       {
-        "count": 82962,
+        "count": 84510,
         "player_id": "421"
       },
       {
-        "count": 79983,
+        "count": 82557,
         "player_id": "11435"
       },
       {
-        "count": 70281,
+        "count": 71991,
         "player_id": "9756"
       },
       {
-        "count": 66888,
+        "count": 67968,
         "player_id": "1373"
       },
       {
-        "count": 60975,
+        "count": 62217,
         "player_id": "12533"
       },
       {
-        "count": 56791,
+        "count": 58842,
         "player_id": "11762"
       },
       {
-        "count": 56500,
+        "count": 58260,
         "player_id": "HOU"
       },
       {
-        "count": 55762,
+        "count": 57162,
         "player_id": "12502"
       },
       {
-        "count": 54768,
-        "player_id": "6865"
-      },
-      {
-        "count": 53199,
+        "count": 55872,
         "player_id": "12500"
       },
       {
-        "count": 49760,
+        "count": 55734,
+        "player_id": "6865"
+      },
+      {
+        "count": 50968,
         "player_id": "13296"
       },
       {
-        "count": 46660,
+        "count": 47748,
         "player_id": "9228"
       },
       {
-        "count": 46466,
+        "count": 47551,
         "player_id": "7553"
       },
       {
-        "count": 45576,
+        "count": 46412,
         "player_id": "SEA"
       },
       {
-        "count": 44952,
+        "count": 45834,
         "player_id": "4943"
       },
       {
-        "count": 43232,
+        "count": 44184,
         "player_id": "4147"
       },
       {
-        "count": 41516,
-        "player_id": "12489"
-      },
-      {
-        "count": 41456,
+        "count": 42800,
         "player_id": "2133"
       },
       {
-        "count": 40887,
+        "count": 42660,
+        "player_id": "12489"
+      },
+      {
+        "count": 42175,
         "player_id": "11533"
       },
       {
-        "count": 40864,
+        "count": 41832,
         "player_id": "11625"
       },
       {
-        "count": 38898,
+        "count": 39945,
         "player_id": "PIT"
       },
       {
-        "count": 38745,
+        "count": 39755,
         "player_id": "13287"
       },
       {
-        "count": 38584,
+        "count": 39448,
         "player_id": "NYG"
       },
       {
-        "count": 35725,
+        "count": 37115,
         "player_id": "NO"
       },
       {
-        "count": 34230,
+        "count": 35226,
         "player_id": "10213"
       },
       {
-        "count": 33918,
+        "count": 34854,
         "player_id": "11563"
       }
     ],
     "drops": [
       {
-        "count": 1263927,
+        "count": 1302644,
         "player_id": "11729"
       },
       {
-        "count": 589329,
+        "count": 608040,
         "player_id": "10219"
       },
       {
-        "count": 365500,
+        "count": 373636,
         "player_id": "9484"
       },
       {
-        "count": 345184,
+        "count": 354662,
         "player_id": "CLE"
       },
       {
-        "count": 297108,
+        "count": 303834,
         "player_id": "LV"
       },
       {
-        "count": 274392,
-        "player_id": "9480"
-      },
-      {
-        "count": 274086,
+        "count": 282834,
         "player_id": "6130"
       },
       {
-        "count": 242432,
+        "count": 282600,
+        "player_id": "9480"
+      },
+      {
+        "count": 249464,
         "player_id": "13269"
       },
       {
-        "count": 226740,
+        "count": 233124,
         "player_id": "JAX"
       },
       {
-        "count": 223688,
+        "count": 230688,
         "player_id": "8205"
       },
       {
-        "count": 201664,
-        "player_id": "11557"
-      },
-      {
-        "count": 200046,
+        "count": 206685,
         "player_id": "11579"
       },
       {
-        "count": 187747,
+        "count": 206332,
+        "player_id": "11557"
+      },
+      {
+        "count": 193529,
         "player_id": "13322"
       },
       {
-        "count": 181332,
+        "count": 186456,
         "player_id": "11603"
       },
       {
-        "count": 178110,
+        "count": 183069,
         "player_id": "2505"
       },
       {
-        "count": 169623,
+        "count": 176499,
         "player_id": "12718"
       },
       {
-        "count": 164034,
+        "count": 169020,
         "player_id": "9482"
       },
       {
-        "count": 146970,
+        "count": 152334,
         "player_id": "13337"
       },
       {
-        "count": 146795,
+        "count": 152120,
         "player_id": "13285"
       },
       {
-        "count": 140778,
+        "count": 146880,
         "player_id": "11435"
       },
       {
-        "count": 136408,
+        "count": 140208,
         "player_id": "6650"
       },
       {
-        "count": 132936,
+        "count": 137760,
         "player_id": "9502"
       },
       {
-        "count": 123550,
+        "count": 126800,
         "player_id": "6083"
       },
       {
-        "count": 119616,
+        "count": 122983,
         "player_id": "13421"
       },
       {
-        "count": 113008,
-        "player_id": "8135"
-      },
-      {
-        "count": 112860,
+        "count": 116964,
         "player_id": "12491"
       },
       {
-        "count": 109800,
+        "count": 116963,
+        "player_id": "8135"
+      },
+      {
+        "count": 112968,
         "player_id": "11539"
       },
       {
-        "count": 107208,
+        "count": 110862,
         "player_id": "5012"
       },
       {
-        "count": 106956,
+        "count": 109593,
         "player_id": "DET"
       },
       {
-        "count": 106092,
+        "count": 109235,
         "player_id": "2020"
       },
       {
-        "count": 105230,
+        "count": 107718,
         "player_id": "CHI"
       },
       {
-        "count": 102256,
+        "count": 105976,
         "player_id": "4035"
       },
       {
-        "count": 99533,
+        "count": 102851,
         "player_id": "9225"
       },
       {
-        "count": 96565,
+        "count": 98850,
         "player_id": "7042"
       },
       {
-        "count": 86584,
+        "count": 90328,
         "player_id": "13281"
       },
       {
-        "count": 80096,
+        "count": 82760,
         "player_id": "12524"
       },
       {
-        "count": 78650,
+        "count": 81525,
         "player_id": "12469"
       },
       {
-        "count": 78078,
+        "count": 81067,
         "player_id": "11834"
       },
       {
-        "count": 77686,
+        "count": 80521,
         "player_id": "6918"
       },
       {
-        "count": 74120,
+        "count": 76464,
         "player_id": "11783"
       },
       {
-        "count": 73269,
+        "count": 75483,
         "player_id": "6783"
       },
       {
-        "count": 72018,
+        "count": 73824,
         "player_id": "5892"
       },
       {
-        "count": 70480,
+        "count": 73772,
         "player_id": "13294"
       },
       {
-        "count": 69264,
+        "count": 72336,
         "player_id": "11625"
       },
       {
-        "count": 68600,
-        "player_id": "HOU"
-      },
-      {
-        "count": 67508,
+        "count": 70210,
         "player_id": "13394"
       },
       {
-        "count": 66080,
+        "count": 70095,
+        "player_id": "HOU"
+      },
+      {
+        "count": 69008,
         "player_id": "13276"
       },
       {
-        "count": 65700,
-        "player_id": "3271"
-      },
-      {
-        "count": 65295,
+        "count": 67680,
         "player_id": "9511"
       },
       {
-        "count": 61648,
-        "player_id": "1166"
+        "count": 67671,
+        "player_id": "3271"
+      },
+      {
+        "count": 63287,
+        "player_id": "7553"
       }
     ]
   },
