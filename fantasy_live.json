@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T15:31:35.731Z",
+  "generated_at": "2026-12-16T15:46:36.071Z",
   "data_type": "fantasy_live",
   "source_health": {
-    "compiled_at": "2026-12-16T15:31:35.726Z",
+    "compiled_at": "2026-12-16T15:46:36.066Z",
     "overall_status": "degraded",
     "sources": {
       "sleeper": {
         "generated_at": "2026-12-16T15:01:36.991Z",
-        "age_minutes": 30,
+        "age_minutes": 45,
         "upstream_health": "ok",
         "valid": true
       },
       "nfl": {
         "generated_at": "2026-11-09T06:00:48.080Z",
-        "age_minutes": 53851,
+        "age_minutes": 53866,
         "upstream_health": "degraded",
         "valid": true
       },
       "market": {
         "generated_at": "2026-12-16T11:00:46.299Z",
-        "age_minutes": 271,
+        "age_minutes": 286,
         "upstream_health": "ok",
         "valid": true,
         "market_players": 196,
