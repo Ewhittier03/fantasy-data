@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T22:46:35.868Z",
+  "generated_at": "2026-12-21T23:01:38.534Z",
   "data_type": "fantasy_live",
   "source_health": {
-    "compiled_at": "2026-12-21T22:46:35.739Z",
+    "compiled_at": "2026-12-21T23:01:38.413Z",
     "overall_status": "ok",
     "sources": {
       "sleeper": {
         "generated_at": "2026-12-21T22:31:36.327Z",
-        "age_minutes": 15,
+        "age_minutes": 30,
         "upstream_health": "ok",
         "valid": true
       },
       "nfl": {
         "generated_at": "2026-12-21T07:02:37.401Z",
-        "age_minutes": 944,
+        "age_minutes": 959,
         "upstream_health": "ok",
         "valid": true
       },
       "market": {
-        "generated_at": "2026-12-21T17:00:40.717Z",
-        "age_minutes": 346,
+        "generated_at": "2026-12-21T23:00:40.332Z",
+        "age_minutes": 1,
         "upstream_health": "ok",
         "valid": true,
         "market_players": 195,
@@ -17441,7 +17441,18 @@
         "gcs": null,
         "gcs_2_0": null
       },
-      "market": null,
+      "market": {
+        "draft_ppr_rank": null,
+        "adp_rank": null,
+        "average_adp": null,
+        "ros_ppr_rank": null,
+        "weekly_flex_rank": null,
+        "weekly_qb_rank": null,
+        "weekly_rb_rank": null,
+        "weekly_wr_rank": null,
+        "weekly_te_rank": null,
+        "season_projected_fantasy_points": null
+      },
       "usage": null,
       "injury": {
         "report_status": null,
@@ -18329,6 +18340,6 @@
   "source_summary": {
     "relevant_players": 258,
     "nfl_matches": 228,
-    "market_matches": 177
+    "market_matches": 178
   }
 }
