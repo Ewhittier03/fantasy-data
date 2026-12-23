@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:31:41.992Z",
+  "generated_at": "2026-12-23T09:16:42.054Z",
   "data_type": "fantasy_static",
   "identity": {
     "sleeper_user_id": "807399587525566464",
     "sleeper_display_name": "EthanWhittier"
   },
   "source_generations": {
-    "sleeper": "2026-12-23T07:01:36.227Z",
+    "sleeper": "2026-12-23T09:01:37.827Z",
     "nfl": "2026-12-21T07:02:37.401Z",
     "market": "2026-12-23T05:00:40.573Z"
   },
@@ -130,7 +130,7 @@
         "trade_review_days": 0,
         "bench_lock": 0,
         "offseason_adds": 0,
-        "leg": 15,
+        "leg": 16,
         "reserve_slots": 1,
         "reserve_allow_cov": 1,
         "daily_waivers_last_ran": 11
@@ -4863,7 +4863,7 @@
         "trade_review_days": 1,
         "bench_lock": 0,
         "offseason_adds": 0,
-        "leg": 15,
+        "leg": 16,
         "reserve_slots": 2,
         "reserve_allow_cov": 1,
         "daily_waivers_last_ran": 18
@@ -8747,6 +8747,21 @@
     }
   },
   "player_identity": {
+    "0": {
+      "sleeper_id": "0",
+      "name": null,
+      "team": null,
+      "position": null,
+      "fantasy_positions": [],
+      "ids": {
+        "sleeper_id": "0",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
+    },
     "421": {
       "sleeper_id": "421",
       "name": "Matthew Stafford",
@@ -12709,6 +12724,23 @@
         "fantasypros_id": null
       }
     },
+    "13670": {
+      "sleeper_id": "13670",
+      "name": "Harrison Wallace III",
+      "team": "ARI",
+      "position": "WR",
+      "fantasy_positions": [
+        "WR"
+      ],
+      "ids": {
+        "sleeper_id": "13670",
+        "espn_id": null,
+        "gsis_id": "00-0041368",
+        "pfr_id": "WallHa00",
+        "pff_id": 145090,
+        "fantasypros_id": null
+      }
+    },
     "13968": {
       "sleeper_id": "13968",
       "name": "Drew Stevens",
@@ -13100,23 +13132,6 @@
         "fantasypros_id": null
       }
     },
-    "JAX": {
-      "sleeper_id": "JAX",
-      "name": "Jacksonville Jaguars",
-      "team": "JAX",
-      "position": "DEF",
-      "fantasy_positions": [
-        "DEF"
-      ],
-      "ids": {
-        "sleeper_id": "JAX",
-        "espn_id": null,
-        "gsis_id": null,
-        "pfr_id": null,
-        "pff_id": null,
-        "fantasypros_id": null
-      }
-    },
     "NO": {
       "sleeper_id": "NO",
       "name": "New Orleans Saints",
@@ -13133,13 +13148,30 @@
         "pff_id": null,
         "fantasypros_id": null
       }
+    },
+    "JAX": {
+      "sleeper_id": "JAX",
+      "name": "Jacksonville Jaguars",
+      "team": "JAX",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "ids": {
+        "sleeper_id": "JAX",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
     }
   },
   "compiler_health": {
-    "player_count": 258,
-    "nfl_matches": 228,
-    "market_matches": 180,
-    "nfl_match_rate": 0.8837209302325582,
-    "market_match_rate": 0.6976744186046512
+    "player_count": 260,
+    "nfl_matches": 229,
+    "market_matches": 181,
+    "nfl_match_rate": 0.8807692307692307,
+    "market_match_rate": 0.6961538461538461
   }
 }
