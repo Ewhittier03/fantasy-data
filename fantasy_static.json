@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T00:01:39.145Z",
+  "generated_at": "2026-12-30T00:16:38.075Z",
   "data_type": "fantasy_static",
   "identity": {
     "sleeper_user_id": "807399587525566464",
     "sleeper_display_name": "EthanWhittier"
   },
   "source_generations": {
-    "sleeper": "2026-12-29T23:31:36.163Z",
+    "sleeper": "2026-12-30T00:01:37.347Z",
     "nfl": "2026-12-21T07:02:37.401Z",
     "market": "2026-12-29T23:00:40.758Z"
   },
@@ -13065,13 +13065,30 @@
         "pff_id": null,
         "fantasypros_id": null
       }
+    },
+    "NYJ": {
+      "sleeper_id": "NYJ",
+      "name": "New York Jets",
+      "team": "NYJ",
+      "position": "DEF",
+      "fantasy_positions": [
+        "DEF"
+      ],
+      "ids": {
+        "sleeper_id": "NYJ",
+        "espn_id": null,
+        "gsis_id": null,
+        "pfr_id": null,
+        "pff_id": null,
+        "fantasypros_id": null
+      }
     }
   },
   "compiler_health": {
-    "player_count": 254,
+    "player_count": 255,
     "nfl_matches": 227,
     "market_matches": 180,
-    "nfl_match_rate": 0.8937007874015748,
-    "market_match_rate": 0.7086614173228346
+    "nfl_match_rate": 0.8901960784313725,
+    "market_match_rate": 0.7058823529411765
   }
 }
